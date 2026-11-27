@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="vn.rikkei.cinemabox.TuKiemTraTest" tests="2" skipped="0" failures="0" errors="0" timestamp="2026-11-27T00:51:56" hostname="bibabibo-2.local" time="0.013">
+  <properties/>
+  <testcase name="apiMauTraVePhim()" classname="vn.rikkei.cinemabox.TuKiemTraTest" time="0.008"/>
+  <testcase name="loiKhongTimThayDungDinhDangChung()" classname="vn.rikkei.cinemabox.TuKiemTraTest" time="0.005"/>
+  <system-out><![CDATA[2026-11-27T07:51:56.675+07:00  INFO 21743 --- [cinemabox] [    Test worker] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [vn.rikkei.cinemabox.TuKiemTraTest]: TuKiemTraTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-11-27T07:51:56.677+07:00  INFO 21743 --- [cinemabox] [    Test worker] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration vn.rikkei.cinemabox.CinemaBoxApplication for test class vn.rikkei.cinemabox.TuKiemTraTest
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

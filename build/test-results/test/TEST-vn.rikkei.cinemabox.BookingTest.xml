@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="vn.rikkei.cinemabox.BookingTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-11-27T00:51:50" hostname="bibabibo-2.local" time="5.95">
+  <properties/>
+  <testcase name="khongDuGhe_Tra409()" classname="vn.rikkei.cinemabox.BookingTest" time="0.547"/>
+  <testcase name="thanhToanThatBai_DuLieuDuocHoanTac()" classname="vn.rikkei.cinemabox.BookingTest" time="0.097"/>
+  <testcase name="datVeThanhCong()" classname="vn.rikkei.cinemabox.BookingTest" time="0.122"/>
+  <testcase name="datVeDongThoai_KhongBanVuotGhe()" classname="vn.rikkei.cinemabox.BookingTest" time="5.178"/>
+  <system-out><![CDATA[07:51:47.920 [Test worker] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [vn.rikkei.cinemabox.BookingTest]: BookingTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+07:51:47.978 [Test worker] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration vn.rikkei.cinemabox.CinemaBoxApplication for test class vn.rikkei.cinemabox.BookingTest
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::                (v3.2.5)
+
+2026-11-27T07:51:48.200+07:00  INFO 21743 --- [cinemabox] [    Test worker] vn.rikkei.cinemabox.BookingTest          : Starting BookingTest using Java 21.0.6 with PID 21743 (started by hoangluong in /Users/hoangluong/Documents/Bailamsinhvien2)
+2026-11-27T07:51:48.201+07:00  INFO 21743 --- [cinemabox] [    Test worker] vn.rikkei.cinemabox.BookingTest          : No active profile set, falling back to 1 default profile: "default"
+2026-11-27T07:51:48.579+07:00  INFO 21743 --- [cinemabox] [    Test worker] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-11-27T07:51:48.614+07:00  INFO 21743 --- [cinemabox] [    Test worker] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 30 ms. Found 6 JPA repository interfaces.
+2026-11-27T07:51:48.833+07:00  INFO 21743 --- [cinemabox] [    Test worker] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-11-27T07:51:48.944+07:00  INFO 21743 --- [cinemabox] [    Test worker] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:cinemabox user=SA
+2026-11-27T07:51:48.945+07:00  INFO 21743 --- [cinemabox] [    Test worker] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-11-27T07:51:49.024+07:00  INFO 21743 --- [cinemabox] [    Test worker] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-11-27T07:51:49.063+07:00  INFO 21743 --- [cinemabox] [    Test worker] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.4.4.Final
+2026-11-27T07:51:49.084+07:00  INFO 21743 --- [cinemabox] [    Test worker] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-11-27T07:51:49.223+07:00  INFO 21743 --- [cinemabox] [    Test worker] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-11-27T07:51:49.251+07:00  WARN 21743 --- [cinemabox] [    Test worker] org.hibernate.orm.deprecation            : HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-11-27T07:51:49.780+07:00  INFO 21743 --- [cinemabox] [    Test worker] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-11-27T07:51:49.782+07:00  INFO 21743 --- [cinemabox] [    Test worker] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-11-27T07:51:49.928+07:00  INFO 21743 --- [cinemabox] [    Test worker] o.s.d.j.r.query.QueryEnhancerFactory     : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-11-27T07:51:50.664+07:00  INFO 21743 --- [cinemabox] [    Test worker] o.s.b.a.h2.H2ConsoleAutoConfiguration    : H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:cinemabox'
+2026-11-27T07:51:50.693+07:00  INFO 21743 --- [cinemabox] [    Test worker] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-11-27T07:51:50.693+07:00  INFO 21743 --- [cinemabox] [    Test worker] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-11-27T07:51:50.695+07:00  INFO 21743 --- [cinemabox] [    Test worker] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 1 ms
+2026-11-27T07:51:50.711+07:00  INFO 21743 --- [cinemabox] [    Test worker] vn.rikkei.cinemabox.BookingTest          : Started BookingTest in 2.647 seconds (process running for 3.278)
+]]></system-out>
+  <system-err><![CDATA[WARNING: A Java agent has been loaded dynamically (/Users/hoangluong/.gradle/caches/modules-2/files-2.1/net.bytebuddy/byte-buddy-agent/1.14.13/979ce25f7d3096a2e82214ba7dc972a05ce7a171/byte-buddy-agent-1.14.13.jar)
+WARNING: If a serviceability tool is in use, please run with -XX:+EnableDynamicAgentLoading to hide this warning
+WARNING: If a serviceability tool is not in use, please run with -Djdk.instrument.traceUsage for more information
+WARNING: Dynamic loading of agents will be disallowed by default in a future release
+]]></system-err>
+</testsuite>
